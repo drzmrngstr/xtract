@@ -22,10 +22,10 @@ A lightweight Python tool that extracts **only the sequence strings** from the *
 
 Clone the repository:
 
-
-git clone https://github.com/
-drzmrngstr/xtract.git
-cd xtract
+     git clone https://github.com/
+     drzmrngstr/xtract.git
+     
+     cd xtract
 
 
 
@@ -34,9 +34,7 @@ cd xtract
 ## 📘 Usage
 
 ### 1. Run FastQC  
-You will get an output folder like:                 
-
-         SRRXXXXXX_fastqc.zip
+You will get an output folder like:SRRXXXXXX_fastqc.zip
 
 ### 2. Unzip the folder (if needed):
 
@@ -46,7 +44,7 @@ You will get an output folder like:
 
 ### 4. Run XTRACT:
 
-   <path>xtract.py folder/fastqc_data.txt output_sequences.fa
+     {path}xtract.py {path}/fastqc_data.txt output_sequences.fa
 
 
 ---
